@@ -12,7 +12,7 @@ client = OpenAI(
     api_key=os.getenv("NVIDIA_API_KEY")
 )
 
-MODEL = "meta/llama-3.1-70b-instruct"
+MODEL = "nvidia/nemotron-3.5-bolt-e4b"
 
 MASTER_SYSTEM_PROMPT = """
 You are LexGuard AI, an expert legal auditor with deep expertise in contract law, 
